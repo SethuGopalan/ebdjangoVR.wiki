@@ -11,7 +11,7 @@ This will create another directory called Tech_projects with several files:
 3) apps.py contains settings for the application configuration.
 
 4) models.py contains a series of classes that Django’s ORM converts to database tables.
-tests.py contains test classes.
+   tests.py contains test classes.
 
-5)views.py contains functions and classes that handle what data is displayed in the HTML templates.
+5) views.py contains functions and classes that handle what data is displayed in the HTML templates.
 
