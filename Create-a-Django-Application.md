@@ -18,12 +18,19 @@ This will create another directory called Tech_projects with several files:
 In order to hook up our app, we need to add it into INSTALLED_APPS in settings.py:
 
 INSTALLED_APPS = [
+
     'django.contrib.admin',
+
     'django.contrib.auth',
+
     'django.contrib.contenttypes',
+
     'django.contrib.sessions',
+
     'django.contrib.messages',
+
     'django.contrib.staticfiles',
+
     'Tech_projects',
 ]
 
