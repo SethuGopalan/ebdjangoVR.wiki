@@ -1,6 +1,6 @@
 db.sqlite3 has been created in the root of Tech_project with Migration Now create rows in your table that are the various projects  show on the site.
 
-create instances of  Tech_Project class,  using the Django shell. The Django shell is similar to the Python shell but allows to access the database and create entries. To access the Django shell, we use another Django management command:
+create instances of  Tech_Project class,  using the Django shell. The Django shell is similar to the Python shell but allows to access the database and create entries. To access the Django shell, command:
 
 python manage.py shell
 
