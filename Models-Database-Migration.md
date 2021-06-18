@@ -12,3 +12,12 @@ Migrations for 'Tech_projects':
     - Create model Tech_Project
 
  Tech_projects/migrations/0001_initial.py has been created in the Tech_projects app
+
+  need to apply the migrations set out in the migrations file and create the database using the migrate command:
+
+ $ python manage.py migrate projects
+
+ Operations to perform:
+  Apply all migrations: Tech_projects
+Running migrations:
+  Applying Tech_projects.0001_initial... OK
