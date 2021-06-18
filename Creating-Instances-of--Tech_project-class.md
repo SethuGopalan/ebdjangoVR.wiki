@@ -15,4 +15,18 @@ description: A web development project.
 
 technology: Django
 
+
+>>> p1 = Project(
+
+...     title='My Team Project',
+
+...     description='A web application project.',
+
+...     technology='Python',
+
+...     image='img/Tech_project1.png'
+
+... )
+>>> p1.save()
+
 image: img/project1.png
