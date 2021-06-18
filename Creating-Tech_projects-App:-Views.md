@@ -2,7 +2,7 @@ need to create view functions to send the data from the database to the HTML tem
 
 In the Tech_projects app, create two different views:
 
-1)An index view that shows a snippet of information about each project
+1) An index view that shows a snippet of information about each project
 
 2) A detail view that shows more information on a particular topic
 
