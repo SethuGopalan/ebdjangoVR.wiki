@@ -43,9 +43,9 @@ def Tech_project_index(request):
 
 created Tech_project_index now add  Tech_project_index.html create the Tech_project_detail() view function. This function will need an additional argument: the id of the project that’s being viewed
 
-def Tech_project_detail(request, pk):
+def Tech_project_detail(request, key):
 
-    tech_project = Tech_Project.objects.get(pk=pk) -> this will perform another query. This query retrieves the project with primary key, key, equal to 
+    tech_project = Tech_Project.objects.get(key=key) -> this will perform another query. This query retrieves the project with primary key, key, equal to 
                                                       that in the function argument,then assign that project in to context dictionary, which we pass to 
                                                       render().          
     context = {
